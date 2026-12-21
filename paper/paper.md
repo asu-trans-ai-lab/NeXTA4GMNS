@@ -1,7 +1,7 @@
 ---
 title: 'The Power of Visualization: Using NeXTA4GMNS for Trajectory Display'
 tags:
-  - Python
+  - C++
   - Transportation
   - Visualization
   - Trajectory analysis
@@ -116,6 +116,8 @@ Table \autoref{tab:modeling_NeXTA} shows exactly how this mapping works. Element
 
 # Practical Applications and Examples
 
+Both examples below can be reproduced from the repository; [REPRODUCING_PAPER.md](https://github.com/asu-trans-ai-lab/NeXTA4GMNS/blob/gh-pages/REPRODUCING_PAPER.md) lists the executable, sample data and menu steps for each figure.
+
 ## OD-Based Trajectory Analysis
 
 NeXTA offers a scientifically grounded environment for exploring transportation dynamics across spatial and temporal dimensions. At the core of this capability is the OD pair and path-based vehicle trajectory filtering interface, illustrated in Figure \autoref{fig:ODFiltering}. This tool allows users to dissect complex movement patterns by filtering trajectories based on origin-destination zones, departure time windows, and vehicle classifications—enabling focused analysis of freight activity, peak-hour congestion, or regional travel demand.
@@ -130,11 +132,11 @@ Building on this structured framework, NeXTA's approach to route-based trajector
 
 ## High-Resolution Empirical Data Analysis
 
-Figure \autoref{fig:NGSIMNeXTA} showcases NeXTA's capabilities when working with high-resolution empirical datasets. In this example, we're visualizing trajectories with the NGSIM I-101 dataset, focusing on Lane 2 with speed and spacing filters applied to extract vehicle behavior patterns within specific spatial and temporal constraints.
+Figure \autoref{fig:NGSIMNeXTA} showcases NeXTA's capabilities when working with high-resolution empirical datasets. In this example, we're visualizing trajectories from the NGSIM I-80 dataset [@NGSIM2007] (the 0400–0415 sample), focusing on Lane 2. A measurement line drawn in the space-time plane reports the vehicle count, density, flow and speed within the selected spatial and temporal window.
 
 This type of detailed analysis opens up entirely new possibilities for understanding traffic flow phenomena. Users can study lane utilization patterns to optimize lane management strategies, identify stop-and-go wave propagation to understand congestion formation, and analyze acceleration profiles to calibrate car-following models. The visual rendering incorporates dynamic overlays—speed profiles, trajectory segment colors, density indicators—that make it much easier to spot important phenomena like shockwave formation, merging conflicts, or capacity bottlenecks.
 
-![2D NGSIM 101 Trajectory Visualization of Lane 2 with distance and speed selection filters applied to highlight specific vehicle behavior patterns.\label{fig:NGSIMNeXTA}](figures/NeXTaNGSIM.jpg)
+![2D NGSIM I-80 trajectory visualization of Lane 2 (observed). The blue line is a user-drawn measurement line; NeXTA reports the vehicle count, density, flow and speed along it.\label{fig:NGSIMNeXTA}](figures/NeXTaNGSIM.jpg)
 
 This capability proves particularly valuable when you're trying to validate microsimulation results against observed data or calibrate model parameters based on real-world traffic dynamics. Traditional approaches to this kind of validation often rely on aggregate statistics that can mask important behavioral details. NeXTA's trajectory-level visualization allows for much more nuanced comparisons between observed and simulated behavior, making it an essential bridge between theoretical model development and practical deployment.
 
