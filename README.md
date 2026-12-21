@@ -1,3 +1,26 @@
+# NeXTA4GMNS: Quick Start
+
+NeXTA (Network eXplorer for Traffic Analysis) is a Windows desktop (GUI)
+application for viewing and editing GMNS networks and for visualizing link
+performance, paths and vehicle trajectories. It is run by double-clicking an
+executable; there is no command-line or Python interface.
+
+**Install:** there is no installer. Use Windows 10/11 (64-bit), download or
+clone this repository and run one of the executables below.
+
+| To do this | Run this | Example input |
+|---|---|---|
+| View/edit a GMNS network, link performance, paths, OD/path filtering | `release/NEXTA.exe` (File > Open Traffic Network Project, then select `node.csv`) | `release/ASU_network_minimum_data_set/node.csv` |
+| Space-time diagrams of NGSIM vehicle trajectories | `2Dtrajectory_visulization/NEXTA_4_NGSIM_0911_2024.exe` (Tools > NGSIM Tools) | `trajectories-0400-0415.txt` inside `2Dtrajectory_visulization/NeXTA4_Trajectory_package.zip` |
+
+**Reproducing the paper's figures:** see [REPRODUCING_PAPER.md](REPRODUCING_PAPER.md)
+for step-by-step instructions, including which executable produced which figure.
+
+**Source code:** `Nexta_source_code/` (C++/MFC, Visual Studio).
+
+The rest of this file is a tutorial on working with GMNS files in QGIS and NeXTA.
+
+---
 Working with GMNS Files in QGIS and NeXTA
 
 Prepared by Dr. Cafer Avcı, Postdoctoral Researcher with Department of Civil & Environmental Engineering, Cornell University, NY, US
